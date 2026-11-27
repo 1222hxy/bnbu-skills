@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="BNBU iSpace Skill Preview">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111b2e"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161f33"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="960" height="440" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="438" rx="15" fill="none" stroke="#24324a" stroke-width="1.5"/>
+
+  <!-- Top Window Bar -->
+  <path d="M 16 1 H 944 Q 959 1 959 16 V 42 H 1 V 16 Q 1 1 16 1 Z" fill="#131c2e"/>
+  <line x1="1" y1="42" x2="959" y2="42" stroke="#24324a" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5.5" fill="#ff5f56"/>
+  <circle cx="42" cy="22" r="5.5" fill="#ffbd2e"/>
+  <circle cx="60" cy="22" r="5.5" fill="#27c93f"/>
+  <text x="480" y="26" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">BNBU iSpace Skill · AI Agent &amp; Read-Only CLI</text>
+
+  <!-- Badge right of title bar -->
+  <rect x="826" y="11" width="116" height="22" rx="11" fill="#0f291e" stroke="#10b981" stroke-opacity="0.45"/>
+  <circle cx="841" cy="22" r="3.5" fill="#10b981"/>
+  <text x="852" y="26" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">READ-ONLY</text>
+
+  <!-- Left Pane: AI Agent Conversation -->
+  <g filter="url(#shadow)">
+    <rect x="24" y="60" width="444" height="356" rx="12" fill="url(#cardGrad)" stroke="#26354f" stroke-width="1"/>
+  </g>
+  <text x="44" y="88" fill="#60a5fa" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">AI AGENT CHAT</text>
+  <line x1="44" y1="98" x2="448" y2="98" stroke="#1f2d45" stroke-width="1"/>
+
+  <!-- User Bubble -->
+  <rect x="116" y="112" width="332" height="52" rx="10" fill="#1d4ed8"/>
+  <text x="132" y="134" fill="#ffffff" font-family="ui-sans-serif, system-ui, 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="500">帮我查一下这周 iSpace 截止的作业和测验，</text>
+  <text x="132" y="153" fill="#dbeafe" font-family="ui-sans-serif, system-ui, 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="500">再把 Linear Algebra 最新课件打包成 ZIP。</text>
+
+  <!-- Tool Call Pill -->
+  <rect x="44" y="178" width="290" height="26" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="56" y="195" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">$ ispace.py check --days 14 &amp;&amp; materials</text>
+
+  <!-- Assistant Response Card -->
+  <rect x="44" y="216" width="404" height="184" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="60" y="239" fill="#f8fafc" font-family="ui-sans-serif, system-ui, 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700">本周待办汇总（Asia/Shanghai）</text>
+
+  <!-- Item 1 -->
+  <rect x="60" y="251" width="372" height="34" rx="6" fill="#172236"/>
+  <rect x="60" y="251" width="4" height="34" rx="2" fill="#f59e0b"/>
+  <text x="74" y="266" fill="#fde68a" font-family="ui-sans-serif, system-ui, 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600">Quiz · Chapter 4 Check (MATH2003)</text>
+  <text x="74" y="280" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Closes: Fri 23:59 · 30 min · 0/1 attempts</text>
+
+  <!-- Item 2 -->
+  <rect x="60" y="293" width="372" height="34" rx="6" fill="#172236"/>
+  <rect x="60" y="293" width="4" height="34" rx="2" fill="#38bdf8"/>
+  <text x="74" y="308" fill="#bae6fd" font-family="ui-sans-serif, system-ui, 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600">Assignment · Lab 5 Trees (COMP2003)</text>
+  <text x="74" y="322" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Due: Sun 22:00 · 2 attachments</text>
+
+  <!-- Item 3 -->
+  <rect x="60" y="335" width="372" height="52" rx="6" fill="#0f251e" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="74" y="353" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600">Linear Algebra 课件已增量同步并打包</text>
+  <text x="74" y="370" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10.5">saved: 3 · unchanged: 8 · localModified: 1 (kept)</text>
+  <text x="74" y="382" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10">ZIP verified: Linear_Algebra_Slides.zip (12 files)</text>
+
+  <!-- Right Pane: CLI & Structured JSON Output -->
+  <g filter="url(#shadow)">
+    <rect x="492" y="60" width="444" height="356" rx="12" fill="url(#cardGrad)" stroke="#26354f" stroke-width="1"/>
+  </g>
+  <text x="512" y="88" fill="#22d3ee" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="0.6">STANDALONE CLI OUTPUT</text>
+  <line x1="512" y1="98" x2="916" y2="98" stroke="#1f2d45" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">
+    <text x="512" y="122" fill="#34d399">$</text>
+    <text x="526" y="122" fill="#e2e8f0">python ispace.py download --course 101 \</text>
+    <text x="526" y="140" fill="#e2e8f0">  --module-id 300 --output ./downloads/math</text>
+
+    <text x="512" y="168" fill="#94a3b8">{</text>
+    <text x="526" y="186" fill="#7dd3fc">"courseId"<tspan fill="#94a3b8">: </tspan><tspan fill="#fbbf24">101</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="526" y="204" fill="#7dd3fc">"summary"<tspan fill="#94a3b8">: {</tspan></text>
+    <text x="544" y="222" fill="#7dd3fc">"selected"<tspan fill="#94a3b8">: </tspan><tspan fill="#fbbf24">12</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="544" y="240" fill="#7dd3fc">"saved"<tspan fill="#94a3b8">: </tspan><tspan fill="#34d399">3</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="544" y="258" fill="#7dd3fc">"unchanged"<tspan fill="#94a3b8">: </tspan><tspan fill="#fbbf24">8</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="544" y="276" fill="#7dd3fc">"skippedLocalModified"<tspan fill="#94a3b8">: </tspan><tspan fill="#c084fc">1</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="544" y="294" fill="#7dd3fc">"failed"<tspan fill="#94a3b8">: </tspan><tspan fill="#34d399">0</tspan></text>
+    <text x="526" y="312" fill="#94a3b8">},</text>
+    <text x="526" y="330" fill="#7dd3fc">"coverage"<tspan fill="#94a3b8">: { </tspan><tspan fill="#7dd3fc">"status"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#34d399">"complete"</tspan><tspan fill="#94a3b8"> }</tspan></text>
+    <text x="512" y="348" fill="#94a3b8">}</text>
+
+    <!-- Bottom pill highlights -->
+    <rect x="512" y="366" width="128" height="28" rx="6" fill="#172554" stroke="#3b82f6" stroke-opacity="0.45"/>
+    <text x="576" y="384" text-anchor="middle" fill="#93c5fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">PDF / Office 校验</text>
+
+    <rect x="650" y="366" width="128" height="28" rx="6" fill="#2e1065" stroke="#a855f7" stroke-opacity="0.45"/>
+    <text x="714" y="384" text-anchor="middle" fill="#d8b4fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">保护本地批注</text>
+
+    <rect x="788" y="366" width="128" height="28" rx="6" fill="#064e3b" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="852" y="384" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">ZIP testzip() 校验</text>
+  </g>
+</svg>
