@@ -1,0 +1,4 @@
+interface:
+  display_name: "BNBU iSpace"
+  short_description: "只读查询北师港浸大 iSpace 课程、测验、作业与公告，增量下载并打包课件资料"
+  default_prompt: "使用 $bnbu-ispace 查询我的 iSpace 课程安排、近期测验与作业、公告或整理下载课件。"
